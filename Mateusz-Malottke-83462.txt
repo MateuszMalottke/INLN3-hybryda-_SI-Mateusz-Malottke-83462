@@ -1,0 +1,13 @@
+Projekt: System recenzji gier komputerowych
+
+Opis:
+Celem projektu jest zaprojektowanie systemu umożliwiającego użytkownikom
+dodawanie ocen oraz recenzji gier komputerowych.
+
+Funkcjonalności:
+- dodawanie recenzji
+- ocenianie gier w skali 1–10
+- przeglądanie listy gier i opinii użytkowników
+
+Autor: Jan Kowalski
+Numer albumu: 123456
